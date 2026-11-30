@@ -9,7 +9,7 @@ Welcome to the **AI-Powered Chess Move Calculator**! This tool is designed to he
 ## 🌐 VISIT PROJECT
 
 Experience the AI Chess Calculator for yourself:  
-👉 **[Click here to visit the project](https://share.google/FPPlJKFuDTZ2r0kt5)**
+👉 **[Click here to visit the project](https://share.google/N9j9LJjBwD9kxDdzB)**
 
 ---
 
@@ -42,7 +42,7 @@ Here is a preview of the AI Chess Move Calculator in action. The clean and intui
 ## 🌐 VISIT PROJECT
 
 Experience the AI Chess Calculator for yourself:  
-👉 **[Click here to visit the project](https://share.google/FPPlJKFuDTZ2r0kt5)**
+👉 **[Click here to visit the project](https://share.google/N9j9LJjBwD9kxDdzB)**
 
 ---
 
